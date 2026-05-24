@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Valentine</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="card active" id="mainScreen">
+
+    <img
+      src="peachandgoma-goma.gif"
+      class="gif"
+    >
+
+    <h1>Будешь моим котей всегда? 💖</h1>
+
+    <div class="buttons">
+
+      <button class="yesBtn" onclick="showLove()">
+        Да
+      </button>
+
+      <button class="noBtn" id="moveBtn">
+        Нет
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- ЭКРАН НЕТ -->
+
+  <div class="card hidden" id="angryScreen">
+
+    <img
+      src="eepy-sleepy.gif"
+      class="gif"
+    >
+
+    <h1>nonono</h1>
+
+    <button class="backBtn" onclick="goBack()">
+  назад
+</button>
+
+  </div>
+
+  <!-- ЭКРАН ДА -->
+
+  <div class="card hidden" id="loveScreen">
+
+    <img
+      src="cute-chubby-cheeks.gif"
+      class="gif"
+    >
+
+    <h1>УРААА 💖</h1>
+
+    <p class="loveText">
+      я тебя очень люблю
+    </p>
+
+<div class="nextButtons">
+
+<button onclick="openNextPage()">
+бя💕
+</button>
+
+<button onclick="openMessage()">
+мя✨
+</button>
+
+</div>  
+
+</div>
+
+<!-- НОВАЯ СТРАНИЦА -->
+
+<div class="card hidden" id="nextPage">
+
+  <img
+    src="cat-eating-cat-cats.gif"
+    class="gif"
+  >
+
+  <h1>выберашке 💖</h1>
+
+  <div class="nextButtons">
+
+<button onclick="openHug()">
+  мямяямям
+</button>
+
+<button onclick="openKiss()">
+  любяшке
+</button>
+
+  </div>
+
+  <!-- СООБЩЕНИЕ -->
+
+<div class="card hidden" id="messagePage">
+
+  <img
+    src="cat-eating-cat-cats.gif"
+    class="gif"
+  >
+
+  <h1>💌 сообщение</h1>
+
+  <div class="messageBox">
+
+    <p class="messageText">
+
+      ты очень важен для меня 💖<br><br>
+
+      мне нравится проводить с тобой время ✨<br><br>
+
+      надеюсь ты всегда будешь рядом 🥺💗<br><br>
+
+      я тебя люблю 😭
+
+    </p>
+
+  </div>
+
+</div>
+
+<!-- ОБНЯТЬ -->
+
+<div class="card hidden" id="hugPage">
+
+  <img
+    src="https://media.tenor.com/Ixq9i4hKfKIAAAAi/cuddle-cat.gif"
+    class="gif"
+  >
+
+  <h1>обнимаю тебя 🫂💖</h1>
+
+</div>
+
+<!-- ПОЦЕЛОВАТЬ -->
+
+<div class="card hidden" id="kissPage">
+
+  <img
+    src="https://media.tenor.com/JjW6w4sQ4AUAAAAi/love-cat.gif"
+    class="gif"
+  >
+
+  <h1>чмок 💋</h1>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
